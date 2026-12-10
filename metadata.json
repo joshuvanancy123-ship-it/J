@@ -1,0 +1,6 @@
+{
+  "name": "12th Std Maths - One Mark Quiz (Tirunelveli)",
+  "description": "12th Standard Mathematics Book Back and Come Book one-mark quiz created by Tirunelveli, with section-wise mark sheets (A, A1, A2) and WhatsApp sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
